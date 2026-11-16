@@ -126,7 +126,6 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Real-World Projects & Examples
 
-- [Bun (Zig components)](https://bun.sh/) – JavaScript runtime leveraging Zig for performance-critical components.
 - [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) – Distributed financial database written in Zig.
 - [Zig Self-Hosted Compiler](https://github.com/ziglang/zig) – Large-scale real-world Zig codebase.
 - [Zig Game Projects](https://github.com/zig-gamedev) – Community-driven game development repositories.
